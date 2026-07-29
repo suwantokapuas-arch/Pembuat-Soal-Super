@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Generator Soal Kurikulum Merdeka SD",
+  "description": "Super App Pembuat Soal, Asesmen & Kisi-kisi SD Kurikulum Merdeka untuk Guru Kelas (1-6) dengan Pilihan Ganda, Majemuk, Isian, Uraian, Literasi, Bobot & Rubrik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
